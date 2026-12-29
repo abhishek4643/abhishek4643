@@ -36,12 +36,13 @@
 
 ## Who Am I?
 
-I'm an AI/ML Engineer from Hyderabad, India who obsesses over the intersection of **Computer Vision**, **Deep Learning**, and **production-grade backend systems**. I don't just prototype — I build things that deploy.
+I'm a **Software Engineer at CSI Global** based in Hyderabad, India, with a strong interest in **Applied AI**, **Computer Vision**, **Large Language Models**, and **Backend Engineering**. I build practical AI applications and reliable software systems.
 
-- Studying **B.Tech Computer Science** with a specialization in AI & ML
-- Won **3 Hackathons** building real AI tools under 24-hour time constraints
-- Scored in the **97th percentile** nationally in Naukri Campus Young Turks 2025
-- Available for **AI/ML internships** and research collaborations
+- Graduated with a **B.Tech in Computer Science and Engineering (2026)** from Guru Nanak Institutions Technical Campus
+- Previously worked as a **Software Development Engineer Intern at Ekthaa**
+- **Runner-Up (2nd of 50+ teams)** at the MakeX National Innovation Hackathon 2026
+- Scored in the **97.03 percentile** nationally in Naukri Young Turks 2025
+- Passionate about AI/ML engineering, model fine-tuning, and technical collaboration
 
 ---
 
